@@ -87,7 +87,7 @@ const CorporatePage: React.FC = () => {
           />
           <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
             {certifications.map((cert, index) => (
-              <div key={index} className="flex items-center gap-4 bg-white p-4 rounded-lg shadow-sm border border-slate-200/70">
+              <div key={index} className="flex items-center gap-4 bg-white p-4 rounded-lg shadow-sm border border-slate-200/70 transition-shadow duration-300 hover:shadow-md">
                 <div className="flex-shrink-0 flex items-center justify-center h-12 w-12 rounded-lg bg-gradient-to-br from-emerald-100 to-sky-100">
                   <Award className="w-7 h-7 bg-clip-text text-transparent bg-gradient-to-r from-emerald-500 to-sky-500" />
                 </div>

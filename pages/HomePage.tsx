@@ -45,12 +45,12 @@ const HomePage: React.FC = () => {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <SectionTitle
                 badge="TEMEL HİZMETLERİMİZ"
-                title="Sürdürülebilirlik Yolculuğunuzda Entegre Çözümler"
+                title="Sürdürübilirlik Yolculuğunuzda Entegre Çözümler"
                 subtitle="Teknoloji ve danışmanlığı birleştirerek yasal uyum, enerji verimliliği ve kurumsal sürdürülebilirlik hedeflerinize ulaşmanızı sağlıyoruz."
             />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {homeServices.map((service, index) => (
-              <div key={index} className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2 border border-slate-200/80 fade-in" style={{ animationDelay: `${index * 150}ms` }}>
+              <div key={index} className="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 border border-slate-200/80 fade-in" style={{ animationDelay: `${index * 150}ms` }}>
                 <div className="flex items-center justify-center h-16 w-16 rounded-xl bg-gradient-to-br from-emerald-100 to-sky-100 mb-6">
                   <service.icon className="h-8 w-8 bg-clip-text text-transparent bg-gradient-to-r from-emerald-500 to-sky-500" />
                 </div>
@@ -70,9 +70,9 @@ const HomePage: React.FC = () => {
                <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-emerald-500/20 rounded-full filter blur-3xl"></div>
                <div className="absolute -top-20 -right-20 w-72 h-72 bg-sky-500/20 rounded-full filter blur-3xl"></div>
               <div className="relative z-10">
-                <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight">İşletmenizi Geleceğe Hazırlamaya Ne Dersiniz?</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-white tracking-tight">İşletmenizi Geleceğe Taşıyın</h2>
                 <p className="mt-4 max-w-2xl mx-auto text-lg text-slate-300">
-                    Kurumunuza özel referans listemiz, vaka analizlerimiz ve ENYS platformu demosu için bizimle iletişime geçin.
+                    Kurumunuza özel çözümlerimiz, vaka analizlerimiz ve C.E.P. / ENYS platformu demosu için bizimle iletişime geçin.
                 </p>
                 <div className="mt-8">
                     <Link

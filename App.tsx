@@ -7,6 +7,7 @@ import CorporatePage from './pages/CorporatePage';
 import ServicesPage from './pages/ServicesPage';
 import ContactPage from './pages/ContactPage';
 import PublicSolutionsPage from './pages/PublicSolutionsPage';
+import ReferencesPage from './pages/ReferencesPage';
 import { useEffect } from 'react';
 
 const ScrollToTop = () => {
@@ -31,6 +32,7 @@ function App() {
             <Route path="/kurumsal" element={<CorporatePage />} />
             <Route path="/hizmetler" element={<ServicesPage />} />
             <Route path="/kamu-cozumleri" element={<PublicSolutionsPage />} />
+            <Route path="/referanslar" element={<ReferencesPage />} />
             <Route path="/iletisim" element={<ContactPage />} />
           </Routes>
         </main>

@@ -15,7 +15,7 @@ interface ReferenceCardProps {
 const ReferenceCard: React.FC<ReferenceCardProps> = ({ icon: Icon, client, service, description, isPublic = false }) => {
     const serviceColor = isPublic ? 'bg-sky-100 text-sky-700' : 'bg-emerald-100 text-emerald-700';
     return (
-        <div className="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-2 border border-slate-200/80 flex flex-col sm:flex-row gap-6 items-start">
+        <div className="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1 border border-slate-200/80 flex flex-col sm:flex-row gap-6 items-start">
             <div className={`flex-shrink-0 flex items-center justify-center h-14 w-14 rounded-xl ${isPublic ? 'bg-sky-100' : 'bg-emerald-100'}`}>
                 <Icon className={`h-7 w-7 ${isPublic ? 'text-sky-500' : 'text-emerald-500'}`} />
             </div>

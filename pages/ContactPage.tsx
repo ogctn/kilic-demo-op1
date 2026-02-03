@@ -107,7 +107,7 @@ const ContactPage: React.FC = () => {
                   <textarea id="message" name="message" rows={5} value={formData.message} onChange={handleChange} className="w-full px-4 py-2.5 border border-slate-300 rounded-lg focus:ring-2 focus:ring-sky-500 focus:border-sky-500 transition duration-150" placeholder="Projeniz veya sorunuz hakkında bilgi verin..." required></textarea>
                 </div>
                 <div>
-                  <button type="submit" disabled={status === 'loading'} className="btn-hover-gradient w-full bg-sky-500 text-white font-semibold px-6 py-3 rounded-lg hover:bg-sky-600 transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5 disabled:bg-sky-400 disabled:cursor-not-allowed flex items-center justify-center gap-2">
+                  <button type="submit" disabled={status === 'loading'} className="w-full bg-sky-500 text-white font-semibold px-6 py-3 rounded-lg hover:bg-sky-600 transition-all duration-300 shadow-md hover:shadow-lg transform hover:-translate-y-0.5 disabled:bg-sky-400 disabled:cursor-not-allowed flex items-center justify-center gap-2">
                     {status === 'loading' && <Loader className="animate-spin w-5 h-5" />}
                     {status !== 'loading' && <Send className="w-5 h-5" />}
                     {status === 'loading' ? 'Gönderiliyor...' : 'Mesajı Gönder'}

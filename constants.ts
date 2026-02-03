@@ -1,17 +1,17 @@
-import { Cpu, Leaf, Droplets, BookOpen, Factory, ShieldCheck, Gavel, Building } from 'lucide-react';
+import { Cpu, Leaf, Droplets, BookOpen, Factory, ShieldCheck, Gavel, Building, Book, Award as AwardIcon } from 'lucide-react';
 
 export const navLinks = [
   { path: '/', label: 'Anasayfa' },
   { path: '/kurumsal', label: 'Kurumsal' },
   { path: '/hizmetler', label: 'Hizmetler' },
   { path: '/kamu-cozumleri', label: 'Kamu Çözümleri' },
+  { path: '/referanslar', label: 'Referanslar' },
 ];
 
 export const homeServices = [
     {
         icon: Gavel,
         title: 'Yasal Uyum & YİDEP Danışmanlığı',
-        // FIX: Corrected typo in 'sürdürülebilirlik'.
         description: 'İklim Kanunu ve yönetmeliklere tam uyum sağlayarak yasal riskleri yönetin ve sürdürülebilirlik hedeflerinize ulaşın.',
     },
     {
@@ -49,7 +49,6 @@ export const allServices = [
     },
     {
         icon: ShieldCheck,
-        // FIX: Corrected typo in 'Sürdürülebilirlik'.
         title: 'ESG & Sürdürülebilirlik Danışmanlığı',
         description: 'Finansal performansı çevresel, sosyal ve yönetişimsel (ESG) metriklerle birleştiren entegre yönetim sistemi kurarak yatırımcı güvenini ve kurumsal itibarınızı artırın.',
     },
@@ -63,7 +62,6 @@ export const allServices = [
 export const corporateValues = [
     'Şeffaflık',
     'Yenilikçilik',
-    // FIX: Corrected typo in 'Sürdürülebilirlik'.
     'Sürdürülebilirlik',
     'Güvenilirlik',
     'Müşteri Odaklılık',
@@ -79,35 +77,6 @@ export const certifications = [
     { name: 'ISO 42001', description: 'Yapay Zeka Yönetim Sistemi' },
 ];
 
-// FIX: Add missing blogPosts export to resolve module not found error.
-export const blogPosts = [
-    {
-        icon: Gavel,
-        category: 'Yasal Uyum',
-        title: 'İklim Kanunu Neler Getiriyor? Şirketler İçin Yol Haritası',
-        excerpt: '7552 sayılı İklim Kanunu\'nun şirketler için getirdiği yeni yükümlülükleri ve uyum sürecinde atılması gereken adımları inceliyoruz.',
-        date: '15 Ağustos 2024',
-        author: 'Hukuk Departmanı'
-    },
-    {
-        icon: Leaf,
-        category: 'Sürdürülebilirlik',
-        title: 'Karbon Ayak İzini Azaltmanın 5 Etkili Yolu',
-        excerpt: 'Kurumsal sürdürülebilirlik hedeflerinize ulaşmak için karbon emisyonlarınızı nasıl azaltabileceğinize dair pratik ve etkili yöntemler.',
-        date: '02 Ağustos 2024',
-        author: 'Çevre Mühendisliği Ekibi'
-    },
-    {
-        icon: Cpu,
-        category: 'Teknoloji',
-        title: 'Enerji Yönetiminde Yapay Zekanın Rolü: ENYS Platformu',
-        excerpt: 'Yapay zeka destekli enerji yönetim platformumuz ENYS\'in, operasyonel verimliliği nasıl artırdığını ve maliyetleri düşürdüğünü keşfedin.',
-        date: '25 Temmuz 2024',
-        author: 'AR-GE Ekibi'
-    }
-];
-
-// FIX: Export 'publicReferences' and 'privateReferences' to resolve module not found error.
 export const publicReferences = [
     {
         icon: Building,
